@@ -1,0 +1,11 @@
+rank,image,true_class,predicted_class,confidence
+1,01_true-Em_pred-C_conf-0.962_guitargoddess_Em_4.jpg,Em,C,0.962483
+2,02_true-G_pred-C_conf-0.960_guitargoddess_G_3.jpg,G,C,0.960141
+3,03_true-G_pred-C_conf-0.947_guitargoddess_G_4.jpg,G,C,0.947048
+4,04_true-G_pred-F_conf-0.940_goodguitarist_G_0.jpg,G,F,0.939941
+5,05_true-C_pred-D_conf-0.928_LaurenBateman_C_1.jpg,C,D,0.928156
+6,06_true-F_pred-C_conf-0.924_goodguitarist_F_1.jpg,F,C,0.923984
+7,07_true-G_pred-C_conf-0.900_guitargoddess_G_2.jpg,G,C,0.899855
+8,08_true-G_pred-C_conf-0.880_guitargoddess_G_1.jpg,G,C,0.880418
+9,09_true-Em_pred-D_conf-0.875_Miscellaneous_Screenshot 2026-04-02 182432_crop_0.jpg,Em,D,0.874674
+10,10_true-G_pred-Em_conf-0.859_Miscellaneous_Screenshot 2026-04-02 142936_crop_0.jpg,G,Em,0.859484
